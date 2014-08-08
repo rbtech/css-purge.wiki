@@ -1,4 +1,4 @@
 # Plugin(s)!
 
-[Grunt - by ](https://github.com/dominikwilkowski/grunt-css-purge)[Dominik Wilkowski](https://github.com/dominikwilkowski)
+[Grunt](https://github.com/dominikwilkowski/grunt-css-purge) - by [Dominik Wilkowski](https://github.com/dominikwilkowski)
 
