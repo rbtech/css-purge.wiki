@@ -1,1 +1,3 @@
-Welcome to the css-purge wiki!
+# Plugins!
+
+[grunt-css-purge](https://github.com/dominikwilkowski/grunt-css-purge)
